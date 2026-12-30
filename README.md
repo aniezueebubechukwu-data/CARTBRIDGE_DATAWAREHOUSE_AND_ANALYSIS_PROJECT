@@ -234,10 +234,6 @@ Full error handling and batch timing logged at each stage.
 > `total_amount_recalc_usd` on app rows represents the estimated promo discount value.
 > This is documented as a source system limitation, not a pipeline error.
 
----
-
-## 📜 License
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
