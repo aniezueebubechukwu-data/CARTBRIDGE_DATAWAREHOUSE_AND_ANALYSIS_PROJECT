@@ -1,8 +1,6 @@
 # CARTBRIDGE_DATAWAREHOUSE_AND_ANALYSIS_PROJECT
 
-# ShopSphere Data Warehouse and Analysis Project
-
-Welcome to the **ShopSphere Data Warehouse and Analysis Project** repository! 🚀
+Welcome to the **CartBridge Data Warehouse and Analysis Project** repository! 🚀
 
 This project demonstrates a **comprehensive end-to-end data warehousing and analytics solution**
 for a global e-commerce retailer operating across two independent sales channels — a legacy
@@ -45,7 +43,6 @@ Develop SQL-based analytics to deliver detailed insights into:
 - **Product Performance** — Revenue and volume analysis across 80 products and 6 categories
 - **Sales Trends** — Monthly revenue trends across two years and two channels
 - **Promotional Effectiveness** — Promo code performance analysis across 12 distinct codes
-- **Strategic Ad Spend** — Data-backed $500,000 advertising budget recommendation
 
 These insights empower stakeholders with key business metrics, enabling data-driven and
 strategic decision-making.
@@ -140,11 +137,7 @@ Calculates support, confidence (A→B and B→A), and lift for all product combi
 Compares promo vs non-promo orders across AOV, revenue contribution, redemption rate,
 estimated discount value, and customer tier targeting.
 
-### 5. 💰 $500K Ad Spend Recommendation
-Data-backed budget allocation across channel, geography, device, and product category.
-Revenue-proportional allocations calculated directly from the fact table.
-
-📄 **[View Full Insights & Recommendations →](Exploration%20and%20Analysis/Insights_and_Reccomendations.md)**
+📄 **[View Full Insights & Recommendations →](Exploration%20and%20Analysis/CartBridge_Insights_and_Recommendations.pdf)**
 
 ---
 
@@ -173,25 +166,25 @@ CartBridge-Data-Warehouse-and-Analysis-Project/
 │   └── website_orders.csv
 │
 ├── Queries/
-│   ├── Database Schema Creation/
-│   │   └── init_database.sql
+│   ├── Database_Schema_Creation/
+│   │   └── DATAWAREHOUSE_SCHEMA_CARTBRIDGEDW.sql
 │   ├── Bronze_Layer/
-│   │   └── Script.sql
+│   │   └── Bronze_Layer.sql
 │   ├── Silver_Layer/
-│   │   └── Script.sql
+│   │   └── SILVER_LAYER.sql
 │   ├── Gold_Layer/
-│   │   └── script.sql
-│   ├── Pipeline_Tests/
-│   │   └── Tests.sql
+│   │   └── Gold_Layer.sql
+│   ├── Pipeline_Data_Quality_Test_Layer/
+│   │   └── Silver_Test_Layer.sql
 │   └── One_Click_Procedure/
-│       └── Script.sql
+│       └── run_full_pipeline_Layer.sql
 │
 ├── Exploration and Analysis/
-│   ├── Analysis_code.sql
-│   └── Insights_and_Recommendations.md
+│   ├── Analysis.sql
+│   └── CartBridge_Insights_and_Recommendations.pdf
 │
 ├── Project Brief/
-│   └── ShopSphere_Cohort7_Project_Brief.md
+│   └── CartBridge_Project_Brief.pdf
 │
 ├── LICENSE
 └── README.md
@@ -224,11 +217,11 @@ Full error handling and batch timing logged at each stage.
 - CSV dataset files
 
 **Steps:**
-1. Run [`init_database.sql`](Queries/Database%20Schema%20Creation/init_database.sql) — creates `CartBridgeDB` and all three schemas
-2. Update file paths in [`Bronze_Layer/Script.sql`](Queries/Bronze_Layer/Script.sql) to match your local CSV locations
+1. Run [`DATAWAREHOUSE_SCHEMA_CARTBRIDGEDW.sql`](Queries/Database%20Schema%20Creation/DATAWAREHOUSE_SCHEMA_CARTBRIDGEDW.sql.sql) — creates `CartBridgeDB` and all three schemas
+2. Update file paths in [`Bronze_Layer/Bronze_Layer.sql`](Queries/Bronze_Layer/Bronze_Layer.sql) to match your local CSV locations
 3. Run scripts in order: Database Schema → Bronze → Silver → Gold
-4. **OR** run [`One_Click_Procedure/Script.sql`](Queries/One_Click_Procedure/Script.sql) to execute all load procedures in one shot
-5. Run [`Analysis_code.sql`](Exploration%20and%20Analysis/Analysis_code.sql) for all analytical outputs
+4. **OR** run [`One_Click_Procedure/run_full_pipeline_Layer.sql`](Queries/One_Click_Procedure/run_full_pipeline_Layer.sql) to execute all load procedures in one shot
+5. Run [`Analysis.sql`](Exploration%20and%20Analysis/Analysis.sql) for all analytical outputs
 
 ---
 
