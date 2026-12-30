@@ -217,7 +217,7 @@ Full error handling and batch timing logged at each stage.
 - CSV dataset files
 
 **Steps:**
-1. Run [`DATAWAREHOUSE_SCHEMA_CARTBRIDGEDW.sql`](Queries/Database%20Schema%20Creation/DATAWAREHOUSE_SCHEMA_CARTBRIDGEDW.sql.sql) — creates `CartBridgeDB` and all three schemas
+1. Run [`DATAWAREHOUSE_SCHEMA_CARTBRIDGEDW.sql`](Queries/Database_Schema_Creation/DATAWAREHOUSE_SCHEMA_CARTBRIDGEDW.sql) — creates `CartBridgeDB` and all three schemas
 2. Update file paths in [`Bronze_Layer/Bronze_Layer.sql`](Queries/Bronze_Layer/Bronze_Layer.sql) to match your local CSV locations
 3. Run scripts in order: Database Schema → Bronze → Silver → Gold
 4. **OR** run [`One_Click_Procedure/run_full_pipeline_Layer.sql`](Queries/One_Click_Procedure/run_full_pipeline_Layer.sql) to execute all load procedures in one shot
